@@ -30,8 +30,8 @@ As funções booleanas implementadas seguem a especificação do exercício:
 
 1. Baixe e instale o [Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution/releases).
 2. Clone este repositório ou baixe o arquivo `.zip`.
-3. Abra o arquivo `main.circ` no Logisim.
-4. Simule as entradas `A` a `J` para visualizar as saídas `O1` a `O20`.
+3. Abra o arquivo `Desafio.circ` no Logisim.
+4. Simule as entradas `A` a `J` para visualizar as saídas `O1` a `O20` no arquivo main.
 
 ## 📸 Imagens do Projeto
 
